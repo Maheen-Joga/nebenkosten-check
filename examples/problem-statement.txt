@@ -1,0 +1,23 @@
+Hausverwaltung Beispiel GmbH · Musterstraße 1 · 10115 Berlin
+Berlin, den 08.01.2026
+
+Betriebskostenabrechnung 2024
+Mieter: Wohnung 3. OG links, 72,00 m²
+Abrechnungszeitraum: 01.01.2024 - 31.12.2024
+
+Kostenart                     Gesamtkosten   Verteilung              Ihr Anteil
+Grundsteuer                   4.820,00 €     Wohnfläche 72/1.240 m²   279,87 €
+Wasserversorgung              6.210,40 €     Personen 2/58            214,15 €
+Entwässerung                  3.980,00 €     Personen 2/58            137,24 €
+Heizkosten                    18.400,00 €    Wohnfläche 72/1.240 m²   1.068,39 €
+Müllbeseitigung               2.950,00 €     Wohnfläche 72/1.240 m²   171,29 €
+Hausreinigung                 3.600,00 €     Wohnfläche 72/1.240 m²   209,03 €
+Verwaltungskosten             2.400,00 €     Wohneinheiten 1/16       150,00 €
+Kontoführungsgebühren         96,00 €        Wohneinheiten 1/16       6,00 €
+Reparatur Haustür             1.120,00 €     Wohnfläche 72/1.240 m²   65,03 €
+Kabelfernsehen                1.728,00 €     Wohneinheiten 1/16       108,00 €
+Sonstige Kosten               640,00 €       Wohnfläche 72/1.240 m²   37,16 €
+
+Summe Ihr Anteil                                                     2.446,16 €
+Abzüglich Ihre Vorauszahlungen                                       1.920,00 €
+Nachzahlung                                                            526,16 €

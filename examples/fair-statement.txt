@@ -1,0 +1,20 @@
+Hausverwaltung Beispiel GmbH · Musterstraße 1 · 10115 Berlin
+Berlin, den 14.05.2026
+
+Betriebskostenabrechnung 2025
+Abrechnungszeitraum: 01.01.2025 - 31.12.2025
+
+Kostenart                     Gesamtkosten   Verteilung              Ihr Anteil
+Grundsteuer                   4.820,00 €     Wohnfläche 72/1.240 m²   279,87 €
+Wasserversorgung              6.210,40 €     Personen 2/58            214,15 €
+Entwässerung                  3.980,00 €     Personen 2/58            137,24 €
+Heizkosten Grundkosten 30 %   5.520,00 €     Wohnfläche 72/1.240 m²   320,52 €
+Heizkosten Verbrauch 70 %     12.880,00 €    Verbrauch 6.410/98.300   839,89 €
+Müllbeseitigung               2.950,00 €     Wohnfläche 72/1.240 m²   171,29 €
+Hausreinigung                 3.600,00 €     Wohnfläche 72/1.240 m²   209,03 €
+Gartenpflege                  1.250,00 €     Wohnfläche 72/1.240 m²    72,58 €
+Sach- und Haftpflichtversicherung 2.130,00 € Wohnfläche 72/1.240 m²   123,68 €
+
+Summe Ihr Anteil                                                     2.368,25 €
+Abzüglich Ihre Vorauszahlungen                                       2.400,00 €
+Guthaben                                                                31,75 €
